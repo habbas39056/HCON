@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | H-CON TRADING CO</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="assets/logo.jpg-removebg-preview.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.jpg-removebg-preview.png" alt="H-CON Logo">
+
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+                    <button class="hamburger"><i class="fas fa-bars"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Inner Hero -->
+        <section class="inner-hero"
+            style="background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('assets/hero_bg.png') no-repeat center center/cover; padding: 150px 0 80px; text-align: center;">
+            <div class="container">
+                <h1 style="font-size: 3.5rem; margin-bottom: 1rem;">Our <span>Projects</span></h1>
+                <p style="color: var(--text-gray); font-size: 1.2rem;">Showcasing our commitment to quality across
+                    various industries.</p>
+            </div>
+        </section>
+
+        <!-- Portfolio Filter Section -->
+        <section class="portfolio-filter"
+            style="padding: 2rem 0; text-align: center; background: rgba(255,102,0,0.05); border-bottom: 1px solid var(--glass-border);">
+            <div class="container">
+                <div class="filter-btns" style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="civil">Civil & Architecture</button>
+                    <button class="filter-btn" data-filter="waterproofing">Waterproofing</button>
+                    <button class="filter-btn" data-filter="industrial">Industrial</button>
+                    <button class="filter-btn" data-filter="specialized">Specialized Services</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Grid -->
+        <section class="portfolio-grid section-padding" style="background: var(--bg-dark);">
+            <div class="container">
+                <div class="portfolio-container"
+                    style="display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 2rem;">
+
+                    <!-- Project 1: Iqbal Moti Wala -->
+                    <div class="portfolio-item civil">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/iqbal_moti_wala.jpg" alt="Iqbal Moti Wala Project">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Civil Construction</span>
+                                    <h3>Iqbal Moti Wala Project</h3>
+                                    <p>Premium architectural development delivering structural excellence.</p>
+                                    <span class="location"><i class="fas fa-map-marker-alt"></i> Defence, Karachi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Junaid Architect Banglow -->
+                    <div class="portfolio-item waterproofing">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/junaid_banglow.jpg" alt="Junaid Architect Project">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Waterproofing</span>
+                                    <h3>Junaid Architect Banglow</h3>
+                                    <p>3000 sq ft extensive roof treatment for lasting protection.</p>
+                                    <span class="location"><i class="fas fa-map-marker-alt"></i> P.E.C.H.S,
+                                        Karachi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Ginsoy Restaurant -->
+                    <div class="portfolio-item specialized">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/ginsoy.jpg" alt="Ginsoy Project">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Specialized Services</span>
+                                    <h3>Ginsoy Restaurant</h3>
+                                    <p>Comprehensive industrial and kitchen waterproofing solutions.</p>
+                                    <span class="location"><i class="fas fa-map-marker-alt"></i> Gulistan-e-Johar,
+                                        Karachi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Bank Al-Habib Store -->
+                    <div class="portfolio-item industrial">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/bank_al_habib.jpg" alt="Bank Al-Habib">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Industrial Maintenance</span>
+                                    <h3>Bank Al-Habib Store</h3>
+                                    <p>1000 sq ft industrial roof treatment at Qaiumabad Korangi.</p>
+                                    <span class="location"><i class="fas fa-ruler-combined"></i> 1000 sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Indus Cable tank -->
+                    <div class="portfolio-item waterproofing">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/indus_cable.jpg" alt="Indus Cable">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Waterproofing</span>
+                                    <h3>Indus Cable UG Tank</h3>
+                                    <p>6000 Gallon underground water tank treatment.</p>
+                                    <span class="location"><i class="fas fa-map-marker-alt"></i> Korangi Industrial
+                                        Area</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Hantex Textile -->
+                    <div class="portfolio-item industrial">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/hantex_looms.jpg" alt="Hantex Textile">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Industrial</span>
+                                    <h3>Hantex Textile Looms</h3>
+                                    <p>Massive 35,000+ sq ft roof top and spinning area treatment.</p>
+                                    <span class="location"><i class="fas fa-ruler-combined"></i> 35,000+ sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 7: City Executive Tower -->
+                    <div class="portfolio-item civil">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/7.png" alt="City Executive Tower">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Civil Construction</span>
+                                    <h3>City Executive Tower</h3>
+                                    <p>40,000 sq ft floor water proofing project.</p>
+                                    <span class="location"><i class="fas fa-map-marker-alt"></i> Airport Area,
+                                        Karachi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 8: Masjid Rehmat ul Alamin -->
+                    <div class="portfolio-item civil">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/masjid.png" alt="Masjid">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Civil Construction</span>
+                                    <h3>Masjid Rehmat ul Alamin</h3>
+                                    <p>Elevation & interior plaster work for 3000 sq ft area.</p>
+                                    <span class="location"><i class="fas fa-map-marker-alt"></i> Mehmoodabad,
+                                        Karachi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 9: Yunus Textile -->
+                    <div class="portfolio-item industrial">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/yunus.png" alt="Yunus Textile">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Industrial</span>
+                                    <h3>Yunus Textile Looms</h3>
+                                    <p>A monumental 112,000 sft specialized treatment project.</p>
+                                    <span class="location"><i class="fas fa-calendar-alt"></i> Oct 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 10: Dany Craft Tower Foundation -->
+                    <div class="portfolio-item waterproofing">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/dany.png" alt="Dany Craft Foundation">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Waterproofing</span>
+                                    <h3>Dany Craft Tower</h3>
+                                    <p>Foundational crystalline waterproofing for high-rise structure.</p>
+                                    <span class="location"><i class="fas fa-map-marker-alt"></i> Saddar, Karachi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 11: DIC Package Solar Area -->
+                    <div class="portfolio-item industrial">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/DIC.png" alt="DIC Package">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Industrial</span>
+                                    <h3>DIC Package Korangi</h3>
+                                    <p>16,000 sft specialized roof treatment.</p>
+                                    <span class="location"><i class="fas fa-ruler-combined"></i> 16,000 sft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 12: JCL Naya Nazimabad -->
+                    <div class="portfolio-item specialized">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/JCL.png" alt="JCL Project">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Specialized Services</span>
+                                    <h3>JCL Naya Nazimabad</h3>
+                                    <p>70,000 sft 3rd coating final application.</p>
+                                    <span class="location"><i class="fas fa-calendar-alt"></i> May 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 13: Phoenix Battery Epoxy -->
+                    <div class="portfolio-item specialized">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/epoxy.png" alt="Phoenix Battery">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Specialized Services</span>
+                                    <h3>Epoxy Flooring at Phoenix</h3>
+                                    <p>15,000 sft chemical-resistant epoxy flooring.</p>
+                                    <span class="location"><i class="fas fa-ruler-combined"></i> 15,000 sft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 14: Exide Battery PU -->
+                    <div class="portfolio-item specialized">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/PU.png" alt="Exide Battery">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Specialized Services</span>
+                                    <h3>PU Flooring at Exide</h3>
+                                    <p>25,000 sft PU flooring for industrial performance.</p>
+                                    <span class="location"><i class="fas fa-calendar-alt"></i> July 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 15: Square One Restaurant -->
+                    <div class="portfolio-item specialized">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/resturant.png" alt="Square One">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Specialized Services</span>
+                                    <h3>Square One Restaurant</h3>
+                                    <p>Specialized 3000 sft restaurant kitchen solution.</p>
+                                    <span class="location"><i class="fas fa-map-marker-alt"></i> Gulistan-e-Johar</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 16: Hantex Bin Qasim -->
+                    <div class="portfolio-item industrial">
+                        <div class="portfolio-card">
+                            <img src="assets/portfolio/roof.png" alt="Hantex Project">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <span class="category">Industrial</span>
+                                    <h3>Hantex Textile Bin Qasim</h3>
+                                    <p>11,500 sft specialized roof treatment project.</p>
+                                    <span class="location"><i class="fas fa-calendar-alt"></i> Aug 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/logo.jpg-removebg-preview.png" alt="H-CON Logo">
+
+                    </a>
+                    <p style="color: var(--text-gray);">Building excellence through advanced construction chemicals and
+                        civil works.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <p style="color: var(--text-gray); margin-bottom: 1rem;"><i class="fas fa-phone"
+                            style="color: var(--secondary); margin-right: 10px;"></i> +92 333 2987447</p>
+                    <p style="color: var(--text-gray);"><i class="fas fa-envelope"
+                            style="color: var(--secondary); margin-right: 10px;"></i> naveedshah77477@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; Copyright 2025 H-CON TRADING CO.All rights reserved.Web Design by <a
+                    href="https://www.yourstechhub.com">YoursTechHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (hamburger) {
+            hamburger.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                const icon = hamburger.querySelector('i');
+                if (navLinks.classList.contains('active')) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+        }
+
+        // Portfolio Filtering Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 400);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
